@@ -1,0 +1,15 @@
+{
+  "title": "The Murder on the Links",
+  "shortTitle": "The Murder on the Links",
+  "author": "Agatha Christie",
+  "year": 1923,
+  "source": "https://standardebooks.org/ebooks/agatha-christie/the-murder-on-the-links",
+  "words": 64890,
+  "pulpDate": null,
+  "repo": "https://github.com/JohnQPulp/TheMurderOnTheLinks",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Murder_on_the_Links",
+  "blurb": "foo",
+  "blurb2": "bar",
+  "useAvif": true,
+  "authorWidth": null
+}
